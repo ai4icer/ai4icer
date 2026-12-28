@@ -4,7 +4,7 @@
 
 I build public datasets, behavioral models, and agent skills for integrated-circuit design — every number traceable, every claim checked against its source.
 
-🌐 **[Explore PLL Atlas](https://ai4icer.github.io/phase-locked-loop-survey/)** · 📝 **[IC & AI notes](https://ai4icer.github.io/blog/)** · 📄 **[PLL survey paper](https://ai4icer.github.io/phase-locked-loop-survey/paper/pll-survey.pdf)**
+🌐 **[Explore PLL Atlas / 探索 PLL 图谱](https://ai4icer.github.io/phase-locked-loop-survey/)** · 📝 **[IC & AI notes](https://ai4icer.github.io/blog/)** · 📄 **[PLL survey paper](https://ai4icer.github.io/phase-locked-loop-survey/paper/pll-survey.pdf)**
 
 ---
 
@@ -49,3 +49,37 @@ Pure-Python behavioral models with TDC/DCO non-idealities and Monte Carlo; **208
 3. **Checks before claims** — a legal netlist, a clean DRC, or exit code 0 never counts as meeting spec.
 
 <sub>Data CC-BY 4.0 (ETH-EECIS subset MIT, Davami &amp; Jang) · Code MIT · Updated continuously, PLL Atlas weekly</sub>
+
+
+---
+
+# 中文版 · ai4ic — 芯片设计 × AI 智能体
+
+**面向锁相环（PLL）、模拟电路设计与证据优先 AI 智能体的开源基础设施。** 所有数字可追溯、所有宣称可核查。
+
+🌐 **[探索 PLL Atlas](https://ai4icer.github.io/phase-locked-loop-survey/)** · 📝 **[IC 与 AI 笔记](https://ai4icer.github.io/blog/)** · 📄 **[PLL 调研论文](https://ai4icer.github.io/phase-locked-loop-survey/paper/pll-survey.pdf)**
+
+## 研究方向
+
+- **锁相环 PLL** — 电荷泵 PLL、全数字 ADPLL、亚采样与注入锁定架构；抖动、杂散与 FoM 均标注积分带宽
+- **模拟 / 射频电路 + AI 智能体** — 尺寸设计、版图签核、Virtuoso 工作流，以及让智能体保持诚实的确定性检查器
+- **证据优先工程** — 流片、仿真、估计三类口径绝不混排；未报告的数据保持 NR，绝不填零
+
+## 旗舰项目
+
+### 🗺️ [PLL Atlas 锁相环图谱](https://ai4icer.github.io/phase-locked-loop-survey/)
+**1,205 颗流片 PLL + 90 个 VCO（2003–2026，13 个 IEEE 会议/期刊）**交互式探索：功耗–抖动散点与 FoM 等值线、架构族对比、杂散分析、「与你的设计对比」百分位工具。FoM 统一重算、数据集逐条核实、11 页综述论文、**每周更新**。
+
+### 🔬 [ADPLL Lab](https://github.com/ai4icer/adpll-modeling)
+分数分频全数字锁相环开源行为级模型：TDC/DCO 非理想性、蒙特卡洛，**208 fs 默认工作点（模型值，非流片）**，附 SystemVerilog / Verilog-AMS 等效模型。
+
+### 🧰 [IC Skill Shelf 芯片设计智能体技能库](https://github.com/ai4icer/ic-design-agent-skills)
+**11 个证据优先的智能体技能**（Claude Code / Codex）：RTL 与验证、模拟/射频设计、版图签核、Virtuoso 工作流、论文调研。配套 [analog-agent-skills](https://github.com/ai4icer/analog-agent-skills) 提供确定性 PLL/模拟检查器（相位噪声→抖动、杂散掩模、FoM、宣称核查），CLI + MCP，22 个离线测试。
+
+## 更多开源工具
+
+- [arxiv-paper-digest](https://github.com/ai4icer/arxiv-paper-digest) — 把每日 arXiv 洪流变成排序阅读清单
+- [deepseek-search-skill](https://github.com/ai4icer/deepseek-search-skill) — 零依赖 DeepSeek 中文检索技能，带花费门禁与隐私护栏
+- [IC 与 AI 笔记](https://ai4icer.github.io/blog/) — PLL/ADPLL、模拟设计与 AI 工具
+
+**关键词**：锁相环、PLL、ADPLL、全数字锁相环、模拟集成电路、射频芯片、芯片设计智能体、EDA、Virtuoso、抖动、相位噪声、FoM、开源数据集
