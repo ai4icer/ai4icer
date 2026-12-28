@@ -83,3 +83,7 @@ Pure-Python behavioral models with TDC/DCO non-idealities and Monte Carlo; **208
 - [IC 与 AI 笔记](https://ai4icer.github.io/blog/) — PLL/ADPLL、模拟设计与 AI 工具
 
 **关键词**：锁相环、PLL、ADPLL、全数字锁相环、模拟集成电路、射频芯片、芯片设计智能体、EDA、Virtuoso、抖动、相位噪声、FoM、开源数据集
+
+## Star History / Star 趋势
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ai4icer/phase-locked-loop-survey,ai4icer/adpll-modeling,ai4icer/ic-design-agent-skills,ai4icer/analog-agent-skills&type=Date)](https://star-history.com/#ai4icer/phase-locked-loop-survey&ai4icer/adpll-modeling&ai4icer/ic-design-agent-skills&ai4icer/analog-agent-skills&Date)
