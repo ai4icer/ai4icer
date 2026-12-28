@@ -1,3 +1,12 @@
+# ai4ic — IC design × AI agents · 芯片设计 × AI 智能体
+
+**[English](#english) · [中文](#中文)** — click a language below to expand · 点击下方语言展开
+
+🌐 **[ai4icer.github.io](https://ai4icer.github.io/)** — bilingual portal, auto-switches by IP · 双语门户站，按 IP 自动切换语言
+
+<details open>
+<summary><b>English</b></summary>
+
 # ai4ic — IC design × AI agents
 
 **Open infrastructure for phase-locked loops, analog design, and evidence-first AI agents.**
@@ -50,8 +59,10 @@ Pure-Python behavioral models with TDC/DCO non-idealities and Monte Carlo; **208
 
 <sub>Data CC-BY 4.0 (ETH-EECIS subset MIT, Davami &amp; Jang) · Code MIT · Updated continuously, PLL Atlas weekly</sub>
 
+</details>
 
----
+<details>
+<summary><b>中文</b></summary>
 
 # 中文版 · ai4ic — 芯片设计 × AI 智能体
 
@@ -84,6 +95,9 @@ Pure-Python behavioral models with TDC/DCO non-idealities and Monte Carlo; **208
 
 **关键词**：锁相环、PLL、ADPLL、全数字锁相环、模拟集成电路、射频芯片、芯片设计智能体、EDA、Virtuoso、抖动、相位噪声、FoM、开源数据集
 
+</details>
+
 ## Star History / Star 趋势
 
 [![Star History Chart](https://api.star-history.com/svg?repos=ai4icer/phase-locked-loop-survey,ai4icer/adpll-modeling,ai4icer/ic-design-agent-skills,ai4icer/analog-agent-skills&type=Date)](https://star-history.com/#ai4icer/phase-locked-loop-survey&ai4icer/adpll-modeling&ai4icer/ic-design-agent-skills&ai4icer/analog-agent-skills&Date)
+
