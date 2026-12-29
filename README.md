@@ -33,9 +33,9 @@ I build public datasets, behavioral models, and agent skills for integrated-circ
 Pure-Python behavioral models with TDC/DCO non-idealities and Monte Carlo; **208 fs default operating point (model, not silicon)**; SystemVerilog / Verilog-AMS equivalents included.
 → [Repository](https://github.com/ai4icer/adpll-modeling) · [DOI](https://doi.org/10.5281/zenodo.25221871)
 
-### 🧰 [IC Skill Shelf](https://github.com/ai4icer/ic-design-agent-skills) — agent skills for chip design
-**11 evidence-first skills** for Claude Code / Codex: RTL & verification, analog/RF sizing, layout signoff, Virtuoso workflows, paper research. Companion **[analog-agent-skills](https://github.com/ai4icer/analog-agent-skills)** ships deterministic PLL/analog checkers (phase-noise→jitter, spur mask, FoM, claim verification) as CLI + MCP with 22 offline tests.
-→ [IC skills](https://github.com/ai4icer/ic-design-agent-skills) · [Analog checkers](https://github.com/ai4icer/analog-agent-skills)
+### 🧰 [IC Skill Shelf](https://github.com/ai4icer/ic-agent-skills) — agent skills for chip design
+**11 evidence-first skills** for Claude Code / Codex: RTL & verification, analog/RF sizing, layout signoff, Virtuoso workflows, paper research. Companion **[analog-checker-mcp](https://github.com/ai4icer/analog-checker-mcp)** ships deterministic PLL/analog checkers (phase-noise→jitter, spur mask, FoM, claim verification) as CLI + MCP with 22 offline tests.
+→ [IC skills](https://github.com/ai4icer/ic-agent-skills) · [Analog checkers](https://github.com/ai4icer/analog-checker-mcp)
 
 ## More open tools
 
@@ -48,7 +48,7 @@ Pure-Python behavioral models with TDC/DCO non-idealities and Monte Carlo; **208
 ## Start here
 
 - **Designing a PLL?** → [PLL Atlas](https://ai4icer.github.io/phase-locked-loop-survey/) to benchmark against 1,295 published designs, then [ADPLL Lab](https://github.com/ai4icer/adpll-modeling) to model your loop.
-- **Building design agents?** → [IC Skill Shelf](https://github.com/ai4icer/ic-design-agent-skills) for playbooks, [analog checkers](https://github.com/ai4icer/analog-agent-skills) for ground truth.
+- **Building design agents?** → [IC Skill Shelf](https://github.com/ai4icer/ic-agent-skills) for playbooks, [analog checkers](https://github.com/ai4icer/analog-checker-mcp) for ground truth.
 - **Just reading?** → [IC & AI notes](https://ai4icerblog.ai.studio/).
 
 ## Principles
@@ -84,8 +84,8 @@ Pure-Python behavioral models with TDC/DCO non-idealities and Monte Carlo; **208
 ### 🔬 [ADPLL Lab](https://github.com/ai4icer/adpll-modeling)
 分数分频全数字锁相环开源行为级模型：TDC/DCO 非理想性、蒙特卡洛，**208 fs 默认工作点（模型值，非流片）**，附 SystemVerilog / Verilog-AMS 等效模型。
 
-### 🧰 [IC Skill Shelf 芯片设计智能体技能库](https://github.com/ai4icer/ic-design-agent-skills)
-**11 个证据优先的智能体技能**（Claude Code / Codex）：RTL 与验证、模拟/射频设计、版图签核、Virtuoso 工作流、论文调研。配套 [analog-agent-skills](https://github.com/ai4icer/analog-agent-skills) 提供确定性 PLL/模拟检查器（相位噪声→抖动、杂散掩模、FoM、宣称核查），CLI + MCP，22 个离线测试。
+### 🧰 [IC Skill Shelf 芯片设计智能体技能库](https://github.com/ai4icer/ic-agent-skills)
+**11 个证据优先的智能体技能**（Claude Code / Codex）：RTL 与验证、模拟/射频设计、版图签核、Virtuoso 工作流、论文调研。配套 [analog-checker-mcp](https://github.com/ai4icer/analog-checker-mcp) 提供确定性 PLL/模拟检查器（相位噪声→抖动、杂散掩模、FoM、宣称核查），CLI + MCP，22 个离线测试。
 
 ## 更多开源工具
 
@@ -99,5 +99,5 @@ Pure-Python behavioral models with TDC/DCO non-idealities and Monte Carlo; **208
 
 ## Star History / Star 趋势
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ai4icer/phase-locked-loop-survey,ai4icer/adpll-modeling,ai4icer/ic-design-agent-skills,ai4icer/analog-agent-skills&type=Date)](https://star-history.com/#ai4icer/phase-locked-loop-survey&ai4icer/adpll-modeling&ai4icer/ic-design-agent-skills&ai4icer/analog-agent-skills&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=ai4icer/phase-locked-loop-survey,ai4icer/adpll-modeling,ai4icer/ic-agent-skills,ai4icer/analog-checker-mcp&type=Date)](https://star-history.com/#ai4icer/phase-locked-loop-survey&ai4icer/adpll-modeling&ai4icer/ic-agent-skills&ai4icer/analog-checker-mcp&Date)
 
