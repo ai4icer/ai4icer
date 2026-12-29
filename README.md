@@ -13,7 +13,7 @@
 
 I build public datasets, behavioral models, and agent skills for integrated-circuit design — every number traceable, every claim checked against its source.
 
-🌐 **[Explore PLL Atlas / 探索 PLL 图谱](https://ai4icer.github.io/phase-locked-loop-survey/)** · 📝 **[IC & AI notes](https://ai4icer.github.io/blog/)** · 📄 **[PLL survey paper](https://ai4icer.github.io/phase-locked-loop-survey/paper/pll-survey.pdf)**
+🌐 **[Explore PLL Atlas / 探索 PLL 图谱](https://ai4icer.github.io/phase-locked-loop-survey/)** · 📝 **[IC & AI notes](https://ai4icerblog.ai.studio/)** · 📄 **[PLL survey paper](https://ai4icer.github.io/phase-locked-loop-survey/paper/pll-survey.pdf)**
 
 ---
 
@@ -43,13 +43,13 @@ Pure-Python behavioral models with TDC/DCO non-idealities and Monte Carlo; **208
 |---|---|
 | [arxiv-paper-digest](https://github.com/ai4icer/arxiv-paper-digest) | Turns the daily arXiv firehose into a ranked reading list — TF-IDF centrality, keywords, optional searchable PDF archive |
 | [deepseek-search-skill](https://github.com/ai4icer/deepseek-search-skill) | Zero-dependency DeepSeek search client + agent skill — spend gate, no prompt leakage, one auditable Python file |
-| [blog](https://ai4icer.github.io/blog/) | IC & AI notes: PLL/ADPLL, analog design, AI tooling |
+| [blog](https://ai4icerblog.ai.studio/) | IC & AI notes: PLL/ADPLL, analog design, AI tooling |
 
 ## Start here
 
 - **Designing a PLL?** → [PLL Atlas](https://ai4icer.github.io/phase-locked-loop-survey/) to benchmark against 1,295 published designs, then [ADPLL Lab](https://github.com/ai4icer/adpll-modeling) to model your loop.
 - **Building design agents?** → [IC Skill Shelf](https://github.com/ai4icer/ic-design-agent-skills) for playbooks, [analog checkers](https://github.com/ai4icer/analog-agent-skills) for ground truth.
-- **Just reading?** → [IC & AI notes](https://ai4icer.github.io/blog/).
+- **Just reading?** → [IC & AI notes](https://ai4icerblog.ai.studio/).
 
 ## Principles
 
@@ -68,7 +68,7 @@ Pure-Python behavioral models with TDC/DCO non-idealities and Monte Carlo; **208
 
 **面向锁相环（PLL）、模拟电路设计与证据优先 AI 智能体的开源基础设施。** 所有数字可追溯、所有宣称可核查。
 
-🌐 **[探索 PLL Atlas](https://ai4icer.github.io/phase-locked-loop-survey/)** · 📝 **[IC 与 AI 笔记](https://ai4icer.github.io/blog/)** · 📄 **[PLL 调研论文](https://ai4icer.github.io/phase-locked-loop-survey/paper/pll-survey.pdf)**
+🌐 **[探索 PLL Atlas](https://ai4icer.github.io/phase-locked-loop-survey/)** · 📝 **[IC 与 AI 笔记](https://ai4icerblog.ai.studio/)** · 📄 **[PLL 调研论文](https://ai4icer.github.io/phase-locked-loop-survey/paper/pll-survey.pdf)**
 
 ## 研究方向
 
@@ -91,7 +91,7 @@ Pure-Python behavioral models with TDC/DCO non-idealities and Monte Carlo; **208
 
 - [arxiv-paper-digest](https://github.com/ai4icer/arxiv-paper-digest) — 把每日 arXiv 洪流变成排序阅读清单
 - [deepseek-search-skill](https://github.com/ai4icer/deepseek-search-skill) — 零依赖 DeepSeek 中文检索技能，带花费门禁与隐私护栏
-- [IC 与 AI 笔记](https://ai4icer.github.io/blog/) — PLL/ADPLL、模拟设计与 AI 工具
+- [IC 与 AI 笔记](https://ai4icerblog.ai.studio/) — PLL/ADPLL、模拟设计与 AI 工具
 
 **关键词**：锁相环、PLL、ADPLL、全数字锁相环、模拟集成电路、射频芯片、芯片设计智能体、EDA、Virtuoso、抖动、相位噪声、FoM、开源数据集
 
