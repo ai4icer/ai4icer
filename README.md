@@ -46,7 +46,7 @@ Pure-Python dual-mode behavioral models (fractional-N via MASH 1-1-1), aligned w
 | Project | What it does |
 |---|---|
 | [arxiv-paper-digest](https://github.com/ai4icer/arxiv-paper-digest) | Turns the daily arXiv firehose into a ranked reading list — TF-IDF centrality, keywords, optional searchable PDF archive |
-| [deepseek-search-skill](https://github.com/ai4icer/deepseek-search-skill) | Zero-dependency DeepSeek search client + agent skill — spend gate, no prompt leakage, one auditable Python file |
+| [ic-agent-skills / deepseek-search](https://github.com/ai4icer/ic-agent-skills/tree/main/skills/deepseek-search) | Zero-dependency DeepSeek search client + agent skill (merged from former `deepseek-search-skill`) — spend gate, no prompt leakage, one auditable Python file |
 | [blog](https://ai4icerblog.ai.studio/) | IC & AI notes: PLL/ADPLL, analog design, AI tooling |
 
 ## Start here
@@ -97,7 +97,7 @@ Pure-Python dual-mode behavioral models (fractional-N via MASH 1-1-1), aligned w
 ## 更多开源工具
 
 - [arxiv-paper-digest](https://github.com/ai4icer/arxiv-paper-digest) — 把每日 arXiv 洪流变成排序阅读清单
-- [deepseek-search-skill](https://github.com/ai4icer/deepseek-search-skill) — 零依赖 DeepSeek 中文检索技能，带花费门禁与隐私护栏
+- [ic-agent-skills / deepseek-search](https://github.com/ai4icer/ic-agent-skills/tree/main/skills/deepseek-search) — 零依赖 DeepSeek 中文检索技能（原 `deepseek-search-skill` 已并入 `ic-agent-skills`），带花费门禁与隐私护栏
 - [IC 与 AI 笔记](https://ai4icerblog.ai.studio/) — PLL/ADPLL、模拟设计与 AI 工具
 
 **关键词**：锁相环、PLL、ADPLL、全数字锁相环、CPPLL、电荷泵锁相环、模拟集成电路、射频芯片、芯片设计智能体、EDA、Virtuoso、抖动、相位噪声、FoM、开源数据集
