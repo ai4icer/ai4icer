@@ -38,7 +38,7 @@ Pure-Python dual-mode behavioral models (fractional-N via MASH 1-1-1), aligned w
 → [Repository](https://github.com/ai4icer/cppll-modeling)
 
 ### 🧰 [IC Skill Shelf](https://github.com/ai4icer/ic-agent-skills) — agent skills for chip design
-**11 evidence-first skills** for Claude Code / Codex: RTL & verification, analog/RF sizing, layout signoff, Virtuoso workflows, paper research. Companion **[analog-checker-mcp](https://github.com/ai4icer/analog-checker-mcp)** ships deterministic PLL/analog checkers (phase-noise→jitter, spur mask, FoM, claim verification) as CLI + MCP with 22 offline tests.
+**19 evidence-first skills** for Claude Code / Codex: RTL & verification, analog/RF sizing, layout signoff, Virtuoso workflows, paper research. Companion **[analog-checker-mcp](https://github.com/ai4icer/analog-checker-mcp)** ships deterministic PLL/analog checkers (phase-noise→jitter, spur mask, FoM, ADC/LDO/op-amp/EM/CDAC/thermal, claim verification) as CLI + MCP with 34 offline tests.
 → [IC skills](https://github.com/ai4icer/ic-agent-skills) · [Analog checkers](https://github.com/ai4icer/analog-checker-mcp)
 
 ## More open tools
@@ -92,7 +92,7 @@ Pure-Python dual-mode behavioral models (fractional-N via MASH 1-1-1), aligned w
 双模电荷泵锁相环开源行为级模型：纯 Python，整数分频 + 分数分频（MASH 1-1-1），与 ADPLL Lab 口径与测试纪律对齐；**241.9 fs 整数 / 330.6 fs 分数（最优带宽，模型值，非流片）**，积分带 100 Hz–20 MHz、3.6 GHz 输出、40 MHz 参考（good 档），66/66 测试通过。
 
 ### 🧰 [IC Skill Shelf 芯片设计智能体技能库](https://github.com/ai4icer/ic-agent-skills)
-**11 个证据优先的智能体技能**（Claude Code / Codex）：RTL 与验证、模拟/射频设计、版图签核、Virtuoso 工作流、论文调研。配套 [analog-checker-mcp](https://github.com/ai4icer/analog-checker-mcp) 提供确定性 PLL/模拟检查器（相位噪声→抖动、杂散掩模、FoM、宣称核查），CLI + MCP，22 个离线测试。
+**19 个证据优先的智能体技能**（Claude Code / Codex）：RTL 与验证、模拟/射频设计、版图签核、Virtuoso 工作流、论文调研。配套 [analog-checker-mcp](https://github.com/ai4icer/analog-checker-mcp) 提供确定性 PLL/模拟检查器（相位噪声→抖动、杂散掩模、FoM、ADC/LDO/运放/EM/CDAC/热与宣称核查），CLI + MCP，34 个离线测试。
 
 ## 更多开源工具
 
